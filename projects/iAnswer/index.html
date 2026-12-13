@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>iAnswer · Mouheb Hidouri</title>
+</head>
+<body>
+<header>
+    <p><a href="../../">Mouheb Hidouri</a></p>
+</header>
+<main>
+    <h1>iAnswer: AI customer-support agent</h1>
+    <p>A Dockerised customer-support chat app with retrieval and a tool-calling agent loop, built without LangChain or a
+        vector database.</p>
+    <p>RAG and the agent loop are hand-built, so every step is visible and testable.</p>
+    <p><a href="https://github.com/JUSTMouheb/iAnswer">View the code on GitHub</a></p>
+    <video controls width="640">
+        <source src="../../assets/ianswer.mp4" type="video/mp4"/>
+    </video>
+    <section>
+        <h2>What I built</h2>
+        <ul>
+            <li>Hand-built RAG: paragraph chunking, local Ollama mxbai-embed-large embeddings, cosine similarity in
+                NumPy, ranking, and context injection.
+            </li>
+            <li>Custom tool-calling loop: a text tool protocol, regex parsing, a Python function registry,
+                conversation-history updates, and a three-step maximum.
+            </li>
+            <li>Backend: FastAPI and Pydantic APIs, PostgreSQL with parameterised psycopg queries, saved multi-turn
+                conversations, JWT login, password validation, CORS.
+            </li>
+            <li>Admin analytics with pandas, and API tests with pytest and FastAPI TestClient.</li>
+            <li>Browser chat interface, all running with Docker Compose.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Results</h2>
+        <p>A working end-to-end agent: chat, retrieval, tool calls, saved history, login and admin analytics, covered by
+            API tests.</p>
+    </section>
+    <section>
+        <h2>Tech used</h2>
+        <p>Python · FastAPI · Pydantic · NumPy · pandas · PostgreSQL · psycopg · JWT · Docker Compose · Ollama · pytest
+            · HTML · JavaScript</p>
+    </section>
+</main>
+<footer>
+    <p>© 2026 Mouheb Hidouri</p>
+</footer>
+</body>
+</html>
