@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <title>Mouheb Hidouri - AI & Data Engineer</title>
+</head>
+<body>
+<header>
+    <h1>Mouheb Hidouri</h1>
+    <p>AI & Data Engineer </p>
+    <p>Give me a mountain of noisy data, and I'll find the part worth acting on.</p>
+    <p>From factory sensors to millions of customer complaints, I build AI that turns raw data into decisions.</p>
+    <p>Based in Berlin - Open to relocation</p>
+    <ul>
+        <li><a href="https://github.com/JUSTMouheb">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mouhebhidouri">LinkedIn</a></li>
+    </ul>
+    <nav>
+        <a href="#experience">Experience</a>
+        <a href="#what-i-built">What I built</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<main>
+    <section id="expertise">
+        <h2>Expertise</h2>
+        <article>
+            <h3>Listening to machines</h3>
+            <p>Time-series ML and anomaly detection</p>
+            <p>I build models that notice when industrial sensors start telling a different story, and I measure
+                them properly.</p>
+        </article>
+        <article>
+            <h3>Teaching models to read</h3>
+            <p>NLP, LLM and RAG systems</p>
+            <p>I build language systems from the ground up, from hand-built retrieval and agent loops to RAG tools
+                that are live in production.</p>
+        </article>
+        <article>
+            <h3>Taming the firehose</h3>
+            <p>Data engineering and streaming pipelines</p>
+            <p>I move data from messy, non-stop sources into clean tables you can actually query.</p>
+        </article>
+        <article>
+            <h3>From notebook to service</h3>
+            <p>Python backends and delivery</p>
+            <p>Models only matter when people can use them, so I ship them as tested, containerised services.</p>
+        </article>
+    </section>
+    <section id="experience">
+        <h2>Experience</h2>
+        <article>
+            <h3>AI/ML Engineer Intern</h3>
+            <p>deZem GmbH - Berlin , Germany</p>
+            <p>Dec2025-May2026</p>
+            <p>Built and benchmarked anomaly-detection models on industrial sensor data, and shipped a FastAPI tools
+                service and a deployed RAG reporting tool.
+            </p>
+        </article>
+        <article>
+            <h3>Data Science Intern</h3>
+            <p>Arab Soft - Tunis,Tunisia</p>
+            <p>Jun2025-Jul2025</p>
+            <p> Automated Python ETL and web-scraping pipelines, and built classification models served through
+                FastAPI.
+            </p>
+        </article>
+        <article>
+            <h3>IT Technical Intern</h3>
+            <p>Banque De Tunisie - Tunis,Tunisia</p>
+            <p>Jun2024-Jul2024</p>
+            <p>Automated workstation provisioning with GLPI and SCCM.
+            </p>
+        </article>
+    </section>
+    <section id="what-i-built">
+        <h2>What I Built</h2>
+        <article>
+            <h3>Anomaly-detection benchmark for industrial sensor data</h3>
+            <p>Engineering thesis at deZem GmbH, Berlin · Grade 18.5/20</p>
+            <p>Built a system that compares four anomaly-detection models on 100k+ point sensor series: deZem's existing
+                model, plus my own Transformer autoencoder, Mamba SSM and BGMM variants. It includes a parallel Rust
+                inference runner, threshold comparison (Gaussian, percentile, EVT/POT) and a React interface. Best
+                result: AUROC 0.98 and 97% anomaly recall on labelled steam-flow data.</p>
+            <ul>
+                <li>PyTorch</li>
+                <li>Mamba SSM</li>
+                <li>Rust</li>
+                <li>FastAPI</li>
+                <li>React</li>
+            </ul>
+            <p><a href="projects/anomaly-benchmark/">Deep dive into the benchmark</a></p>
+        </article>
+        <article>
+            <h3>DeepDive: retail demand forecasting (in progress)</h3>
+            <p>Personal project</p>
+            <p>Done: data understanding, and a PySpark pipeline that brings together sales, prices, promotions and
+                seasonal data. Now: data preparation.</p>
+            <p>Next: demand features, a LightGBM vs XGBoost vs SARIMAX comparison, and a forecasting API.</p>
+            <ul>
+                <li>PySpark</li>
+                <li>pandas</li>
+                <li>NumPy</li>
+            </ul>
+            <p><a href="projects/deepdive/">Deep dive into DeepDive</a></p>
+        </article>
+        <article>
+            <h3>iAnswer: AI customer-support agent</h3>
+            <p>Personal project</p>
+            <p>RAG and a tool-calling agent loop built by hand, with no LangChain or vector database. Includes a FastAPI
+                backend, PostgreSQL, JWT login and API tests.</p>
+            <ul>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>Ollama</li>
+                <li>Docker</li>
+                <li>pytest</li>
+            </ul>
+            <p><a href="projects/ianswer/">Deep dive into iAnswer</a></p>
+        </article>
+        <article>
+            <h3>BRIEFLY: streaming news pipeline and chatbot</h3>
+            <p>ESPRIT team project, six members</p>
+            <p>Live ingestion from 60+ RSS feeds through Kafka and Spark into Delta Lake, with a RAG chatbot on top,
+                running locally and on Azure.</p>
+            <ul>
+                <li>Kafka</li>
+                <li>Spark Streaming</li>
+                <li>Delta Lake</li>
+                <li>Azure Databricks</li>
+                <li>LangGraph</li>
+            </ul>
+            <p><a href="projects/briefly/">Deep dive into BRIEFLY</a></p>
+        </article>
+        <article>
+            <h3>ResolveAI: complaint classification research (in progress)</h3>
+            <p>Personal project</p>
+            <p>Done: data understanding over 2.3M+ real consumer complaints, processing multi-GB data on limited
+                RAM.</p>
+            <p>Next: a classical baseline, then a Transformer classifier.</p>
+            <ul>
+                <li>pandas</li>
+                <li>spaCy</li>
+                <li>NLTK</li>
+            </ul>
+            <p><a href="projects/resolveai/">Deep dive into ResolveAI</a></p>
+        </article>
+    </section>
+    <section id="education">
+        <h2>Education</h2>
+        <article>
+            <h3>Engineering Degree in Computer Science, Data Science Specialisation</h3>
+            <p>ESPRIT School of Engineering, Tunis, Tunisia</p>
+            <p>2023 – 2026</p>
+            <p>Recognised as Master's-equivalent in Germany.</p>
+            <p>Thesis: anomaly-detection benchmark at deZem GmbH. Grade 18.5/20, <i lang="fr">excellente avec
+                félicitations du jury</i>.</p>
+        </article>
+        <article>
+            <h3>Preparatory Cycle in Physics and Chemistry</h3>
+            <p>IPEIN, Nabeul, Tunisia</p>
+            <p>2021 – 2023</p>
+        </article>
+    </section>
+    <section id="certificates">
+        <h2>Certificates</h2>
+        <ul>
+            <li>NVIDIA Deep Learning Institute: Building Transformer-Based NLP Applications (2025)</li>
+            <li>IBM: Develop Generative AI Applications (2026)</li>
+            <li>IBM: Build RAG Applications: Get Started (2026)</li>
+            <li>AWS Academy Graduate: Cloud Foundations (2025)</li>
+            <li>DataCamp: Intermediate SQL, Joining Data in SQL, Data Manipulation in SQL (2026)</li>
+        </ul>
+        <p><a href="https://www.linkedin.com/in/mouhebhidouri/details/certifications/">All certificates on LinkedIn</a>
+        </p>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <ul>
+            <li><a href="https://www.linkedin.com/in/mouhebhidouri">LinkedIn</a></li>
+            <li><a href="mailto:hidourimouheb321@gmail.com">Email</a></li>
+        </ul>
+    </section>
+</main>
+<footer>
+    © 2026 Mouheb Hidouri
+</footer>
+</body>
+</html>
